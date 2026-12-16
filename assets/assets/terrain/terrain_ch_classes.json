@@ -1,0 +1,56 @@
+{
+  "format": "guideme-terrain-classes-v1",
+  "width": 4096,
+  "height": 2160,
+  "west": 6.86024,
+  "east": 8.17597,
+  "south": 45.84814,
+  "north": 46.32931,
+  "rows": "web-mercator",
+  "encoding": {
+    "slopeClass": [
+      0,
+      2
+    ],
+    "aspect": [
+      2,
+      3
+    ],
+    "elevationBand100m": [
+      5,
+      6
+    ],
+    "zone": [
+      11,
+      5
+    ]
+  },
+  "slopeLimitsDeg": [
+    30.0,
+    35.0,
+    40.0
+  ],
+  "slopeFile": {
+    "name": "terrain_ch_slope.bin.gz",
+    "encoding": "uint8 slope in whole degrees, 255 = outside the zones"
+  },
+  "zones": [
+    "CH-4111",
+    "CH-4112",
+    "CH-4113",
+    "CH-4115",
+    "CH-4116",
+    "CH-4122",
+    "CH-4123",
+    "CH-4124",
+    "CH-4125",
+    "CH-4212",
+    "CH-4221",
+    "CH-4222",
+    "CH-4223",
+    "CH-4224",
+    "CH-4225",
+    "CH-4232"
+  ],
+  "source": "Copernicus DEM GLO-30 (DLR / Airbus, provided under COPERNICUS by the EU and ESA)"
+}
