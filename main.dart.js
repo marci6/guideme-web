@@ -93699,7 +93699,7 @@ A.aL9.prototype={
 $1(a){return this.a.z5()},
 $S:6}
 A.aL8.prototype={
-$1(a){return A.ajx(A.b([A.Gv(B.aCs,new A.aL7(this.a,a))],t.p),B.UU,B.aBD)},
+$1(a){return A.ajx(A.b([A.Gv(B.aCt,new A.aL7(this.a,a))],t.p),B.UU,B.aBD)},
 $S:101}
 A.aL7.prototype={
 $0(){var s=this.a.gh4().aP($.b8p().gcP(),t.J4)
@@ -93851,7 +93851,7 @@ A.aaP.prototype={
 M(a){return B.Z5}}
 A.a9m.prototype={
 M(a){var s=null
-return A.iz(new A.b9(B.a0V,A.cN(A.b([B.a2S,B.ed,A.a7(this.c,s,s,s,s,B.dJ,s),B.c8,A.a7(this.d,3,B.bu,s,A.w(a).ok.Q,B.dJ,s),B.dI,A.Gv(B.aCb,this.e)],t.p),B.M,B.B,B.aj),s),s,s)}}
+return A.iz(new A.b9(B.a0V,A.cN(A.b([B.a2S,B.ed,A.a7(this.c,s,s,s,s,B.dJ,s),B.c8,A.a7(this.d,3,B.bu,s,A.w(a).ok.Q,B.dJ,s),B.dI,A.Gv(B.aCc,this.e)],t.p),B.M,B.B,B.aj),s),s,s)}}
 A.a7F.prototype={
 M(a){var s,r,q,p=null,o=this.c,n=o.a,m=n.mW(new A.bI(Date.now(),0,!1).pt()),l=n.gaOK(),k=n.a,j=k.length===0?p:new A.a5(k,new A.aLG(),A.a_(k).h("a5<1,bI>")).ho(0,new A.aLH())
 A.b2W(p,B.je)
@@ -93895,7 +93895,7 @@ d.push(new A.b9(B.A8,A.cy(A.b([new A.jZ(n.a,!0,i),B.cG,new A.nx(1,B.fC,A.a7(new 
 d.push(A.a7("Problemi valanghivi",i,i,i,f,i,i))
 d.push(B.aC)
 s=g.x
-if(s.length===0)d.push(B.aCf)
+if(s.length===0)d.push(B.aCg)
 for(r=s.length,o=0;o<s.length;s.length===r||(0,A.r)(s),++o)d.push(new A.acn(s[o],i))
 s=g.y
 r=s.a
@@ -94499,7 +94499,7 @@ A.aes.prototype={
 eg(a,b){var s=this,r=null,q=s.e,p=A.mt(q.d).Y(0,A.mt(q.e)),o=A.w(a).ok,n=t.p,m=A.b([A.cy(A.b([A.fU(A.a7(q.b,1,B.bu,r,o.w,r,r),1),A.fY(r,r,B.vX,r,r,new A.aWh(b),r,r,"Chiudi traccia",r)],n),B.M,B.B,B.a0,0),A.a7(A.RU(p.a)+" \xb7 +"+B.d.ar(p.b)+" m \xb7 "+A.b6R(q.gPF()),r,r,r,o.z,r,r)],n),l=b.bk($.aj9(),t.On)
 l=l==null?r:l.a
 if(l===q.a)m.push(A.a7("Verde: Rr \u2264 1 \xb7 Rosso: Rr > 1",r,r,r,o.Q,r,r))
-m.push(A.x_(B.cY,A.b([A.a40(B.AV,B.aBZ,new A.aWi(s,a)),A.a40(B.vW,B.aBQ,new A.aWj(s,a,b)),A.a40(B.AX,B.UW,new A.aWk(s,a))],n),B.fh,0,0))
+m.push(A.x_(B.cY,A.b([A.a40(B.AV,B.aC_,new A.aWi(s,a)),A.a40(B.vW,B.aBR,new A.aWj(s,a,b)),A.a40(B.AX,B.UW,new A.aWk(s,a))],n),B.fh,0,0))
 return A.Tt(new A.b9(B.a0Q,A.cN(m,B.aN,B.B,B.aj),r),4,r)}}
 A.aWh.prototype={
 $0(){var s=this.a
@@ -95221,8 +95221,8 @@ else{k=A.bcx(m)
 k.toString
 k=A.a7(k,i,i,i,i,i,i)}r.push(new A.Aw(m,l,k,!0,B.Z,i,o))}q.push(new A.Av(s,new A.atL(f),A.cN(r,B.M,B.B,B.a0),i,t.Fr))
 if(s===B.h8){s=t.y
-q.push(A.a2Q(new A.atM(f),B.a4k,A.cn([g.f],s),!0,s))}q.push(A.Be(B.Z,i,f.gael(),B.aCr,B.aCx,g.d))
-q.push(A.Be(B.Z,i,f.gaej(),B.aCw,B.aBW,g.a))
+q.push(A.a2Q(new A.atM(f),B.a4k,A.cn([g.f],s),!0,s))}q.push(A.Be(B.Z,i,f.gael(),B.aCs,B.aCy,g.d))
+q.push(A.Be(B.Z,i,f.gaej(),B.aCx,B.aBX,g.a))
 q.push(B.aC)
 q.push(A.a7("Giorno",i,i,i,h,i,i))
 q.push(B.c8)
@@ -95428,7 +95428,7 @@ $1(a){return B.d.ar(a*255)&255},
 $S:562}
 A.a0r.prototype={
 M(a){var s,r=null,q=A.tP(r,B.aBF),p=A.b([B.ard],t.p)
-for(s=0;s<4;++s)p.push(A.jo(!1,r,r,r,!0,r,r,r,!0,r,B.a2N,r,r,r,r,r,!1,r,r,r,r,r,B.aBG,r,A.a7(B.a6A[s],r,r,r,r,r,r),r,A.rz(B.aC0,r,r,new A.ayx(a),r,r),r))
+for(s=0;s<4;++s)p.push(A.jo(!1,r,r,r,!0,r,r,r,!0,r,B.a2N,r,r,r,r,r,!1,r,r,r,r,r,B.aBG,r,A.a7(B.a6A[s],r,r,r,r,r,r),r,A.rz(B.aC1,r,r,new A.ayx(a),r,r),r))
 return A.ot(q,A.zP(p,r,r,!1),r,r)}}
 A.ayx.prototype={
 $0(){return this.a.al(t.Pu).f.pH(B.awp)},
@@ -95460,7 +95460,7 @@ else n=r
 j=new A.aR(4,4)
 s.push(A.b8H(g,g,new A.e1(n,g,g,new A.d4(j,j,j,j),g,g,B.bp),B.P,g,7,B.a0Y,k))}s=A.cy(s,B.M,B.jY,B.a0,0)
 r=A.b([],c)
-if(h.e!==5)r.push(A.rz(B.aCC,g,g,new A.aQV(a),g,g))
+if(h.e!==5)r.push(A.rz(B.aCD,g,g,new A.aQV(a),g,g))
 r.push(B.xG)
 q=h.e===5
 p=q?new A.aQW(a):new A.aQX(h)
@@ -96016,7 +96016,7 @@ $0(){return this.a.x.G(0,this.b.a[1])},
 $S:0}
 A.aSM.prototype={
 $1(a){var s=null
-return A.ajx(A.b([A.rz(B.xO,s,s,new A.aSK(a),s,s),A.Gv(B.aBT,new A.aSL(a))],t.p),s,B.aBC)},
+return A.ajx(A.b([A.rz(B.xO,s,s,new A.aSK(a),s,s),A.Gv(B.aBU,new A.aSL(a))],t.p),s,B.aBC)},
 $S:101}
 A.aSK.prototype={
 $0(){return A.cx(this.a,!1).m4(!1)},
@@ -96026,7 +96026,7 @@ $0(){return A.cx(this.a,!1).m4(!0)},
 $S:0}
 A.b_P.prototype={
 $1(a){var s=null,r=this.a
-return A.ajx(A.b([A.rz(B.xO,s,s,new A.b_M(a),s,s),A.Gv(B.UY,new A.b_N(r,a))],t.p),new A.L9(r,B.a3h,B.axi,B.awZ,!0,B.awc,B.awd,new A.b_O(a),!0,s),B.aC3)},
+return A.ajx(A.b([A.rz(B.xO,s,s,new A.b_M(a),s,s),A.Gv(B.UY,new A.b_N(r,a))],t.p),new A.L9(r,B.a3h,B.axi,B.awZ,!0,B.awc,B.awd,new A.b_O(a),!0,s),B.aC4)},
 $S:101}
 A.b_O.prototype={
 $1(a){var s=B.e.h5(a)
@@ -96054,7 +96054,7 @@ r=t.p
 s=A.cy(A.b([j,s,A.fY(q,q,B.a2r,q,q,J.el(k?o.a:o.b)?q:p.gaFw(),q,q,"Cancella tratto",q)],r),B.M,B.B,B.a0,0)
 j=A.a7(k?"Traccia con le pelli fino a 25\xb0, tornanti sui pendii ripidi":"Discesa su pendii fino a "+B.d.ar(o.z.a)+"\xb0",q,q,q,q,q,q)
 k=k?o.x:o.y
-k=A.b([s,A.cy(A.b([A.fU(A.Be(B.Z,!0,new A.azc(this,p),j,B.aBL,k),1),A.fY(q,q,B.AU,q,q,new A.azd(a),q,q,"Impostazioni del percorso",q)],r),B.M,B.B,B.a0,0)],r)
+k=A.b([s,A.cy(A.b([A.fU(A.Be(B.Z,!0,new A.azc(this,p),j,B.aBM,k),1),A.fY(q,q,B.AU,q,q,new A.azd(a),q,q,"Impostazioni del percorso",q)],r),B.M,B.B,B.a0,0)],r)
 if(this.f)k.push(B.are)
 k.push(A.x_(B.Vj,A.b([new A.xC("Distanza",A.RU(n.a),q),new A.xC("Dislivello +",""+B.d.ar(n.b)+" m",q),new A.xC("Dislivello \u2212",""+B.d.ar(n.c)+" m",q),new A.xC("Salita stimata",A.b6R(l),q)],r),B.fh,4,16))
 if(J.el(o.a)&&J.el(o.b))k.push(A.a7("Salita: 0 punti",q,q,q,m.ok.Q,q,q))
@@ -96092,7 +96092,7 @@ o=A.a7("Impostazioni del percorso",p,p,p,l.r,p,p)
 s=A.a7("Salita: la traccia resta sotto i 25\xb0 e fa i tornanti sui pendii pi\xf9 ripidi; evita i pendii oltre 40-45\xb0.",p,p,p,l.z,p,p)
 r=n.a
 q=""+B.d.ar(r)
-return A.jy(!0,new A.b9(B.lG,A.cN(A.b([o,B.aC,s,B.ed,A.a7("Discesa: pendenza massima del pendio "+q+"\xb0",p,p,p,l.x,p,p),A.b5e(15,q+"\xb0",45,30,m.gae4(),r),A.Be(B.Z,p,m.gae_(),B.aC2,B.aCF,n.b),A.a7("Il percorso automatico non conosce bosco, crepacci, cornici e corsi d'acqua: controllalo sulla mappa e sul posto.",p,p,p,l.Q,p,p)],t.p),B.aN,B.B,B.aj),p),!1,B.Z,!0)}}
+return A.jy(!0,new A.b9(B.lG,A.cN(A.b([o,B.aC,s,B.ed,A.a7("Discesa: pendenza massima del pendio "+q+"\xb0",p,p,p,l.x,p,p),A.b5e(15,q+"\xb0",45,30,m.gae4(),r),A.Be(B.Z,p,m.gae_(),B.aC3,B.aCG,n.b),A.a7("Il percorso automatico non conosce bosco, crepacci, cornici e corsi d'acqua: controllalo sulla mappa e sul posto.",p,p,p,l.Q,p,p)],t.p),B.aN,B.B,B.aj),p),!1,B.Z,!0)}}
 A.aCK.prototype={}
 A.b1F.prototype={
 $2(a,b){var s=this.a.i(0,new A.Y(B.f.bg(a,8),B.f.bg(b,8)))
@@ -96427,7 +96427,7 @@ A.wz.prototype={}
 A.rt.prototype={
 cE(){return null}}
 A.a2j.prototype={
-eg(a,b){var s,r,q,p=null,o=b.bk($.aj7(),t.U9),n=b.bk($.b2E(),t.ZT),m=b.bk($.b8n(),t.wQ),l=b.bk($.blm(),t.Q6),k=A.w(a).ok,j=A.tP(p,B.aCv),i=t.p,h=A.b([B.aI2,B.aC,B.aGx,B.fy],i),g=o==null,f=!g
+eg(a,b){var s,r,q,p=null,o=b.bk($.aj7(),t.U9),n=b.bk($.b2E(),t.ZT),m=b.bk($.b8n(),t.wQ),l=b.bk($.blm(),t.Q6),k=A.w(a).ok,j=A.tP(p,B.aCw),i=t.p,h=A.b([B.aI2,B.aC,B.aGx,B.fy],i),g=o==null,f=!g
 if(f){A:{s=n.gp()
 if(s!=null)r=(s==null?t.w0.a(s):s).w===0
 else r=!1
@@ -96439,7 +96439,7 @@ break A}r=B.arf
 break A}h.push(r)}if(m!=null&&l!=null){r=A.b([new A.adI(m,l,f,p),B.dI],i)
 if(f&&n.gp()!=null){g=n.gp()
 g.toString
-B.b.O(r,A.b([new A.afE(g,m,l,p),B.dI,A.a7("Il tuo gruppo",p,p,p,k.w,p,p),B.Vz,B.aC,A.Tt(A.ba6(A.b([new A.Nu(m,p)],i),B.a0J,B.AU,B.ud,B.aCE,p,B.aC4),p,B.Z)],i))}else if(g)B.b.O(r,A.b([A.a7("Questionario",p,p,p,k.w,p,p),new A.Nu(m,p),B.aC,A.a7("Gruppo",p,p,p,k.x,p,p),B.Vz],i))
+B.b.O(r,A.b([new A.afE(g,m,l,p),B.dI,A.a7("Il tuo gruppo",p,p,p,k.w,p,p),B.Vz,B.aC,A.Tt(A.ba6(A.b([new A.Nu(m,p)],i),B.a0J,B.AU,B.ud,B.aCF,p,B.aC5),p,B.Z)],i))}else if(g)B.b.O(r,A.b([A.a7("Questionario",p,p,p,k.w,p,p),new A.Nu(m,p),B.aC,A.a7("Gruppo",p,p,p,k.x,p,p),B.Vz],i))
 B.b.O(h,r)}h.push(B.dI)
 if(f){i=n.gp()
 i=i==null?p:i.a
@@ -96523,7 +96523,7 @@ i=c.a
 o=A.b([j,B.aC,o,B.aC,A.cy(A.b([new A.jZ(this.e.a,!0,e),B.cG,A.fU(A.a7(i==null?"Rp \u2013":"Rp "+A.m(i)+" / ("+c.b+" \xd7 "+c.c+" \xd7 "+c.d+") = "+$.b7X().i8(r),e,e,e,e,e,e),1)],g),B.M,B.B,B.a0,0)],g)
 for(c=c.e,j=c.length,f=0;f<c.length;c.length===j||(0,A.r)(c),++f)B.b.O(o,A.b([B.aw8,A.cy(A.b([B.a2s,B.xD,new A.nx(1,B.fC,A.a7(A.bcA(c[f]),e,e,e,e,e,e),e)],g),B.aN,B.B,B.a0,0)],g))
 if(k!=null)B.b.O(o,A.b([B.aC,A.a7(A.m(k)+"% della traccia con Rr > 1",e,e,e,e,e,e)],g))
-if(this.r&&m)B.b.O(o,A.b([B.aC,A.b3N(B.m8,B.aC1,new A.aVv(a0,q,p,n,a))],g))
+if(this.r&&m)B.b.O(o,A.b([B.aC,A.b3N(B.m8,B.aC2,new A.aVv(a0,q,p,n,a))],g))
 return A.Tt(new A.b9(B.hz,A.cN(o,B.aN,B.B,B.a0),e),e,e)}}
 A.aVu.prototype={
 $1(a){return!a},
@@ -96556,7 +96556,7 @@ f=A.b([],t.gA)
 for(e=t.Rd,n=0;n<5;++n){i=B.ajY[n]
 if(i!==B.rN)f.push(new A.i2(i,A.a7(A.bs3(i),d,d,d,d,d,d),B.dM,d,e))}j=A.b9W(!0,f,new A.aOk(a),j,t.zS)
 f=b.d==null
-s=A.b([s,q,l,k,g,j,A.Be(B.Z,d,a.gaew(),A.a7(f?"Dal bollettino":"modificato",d,d,d,d,d,d),B.aBN,p.e)],r)
+s=A.b([s,q,l,k,g,j,A.Be(B.Z,d,a.gaew(),A.a7(f?"Dal bollettino":"modificato",d,d,d,d,d,d),B.aBO,p.e)],r)
 if(!(c&&o&&h&&f&&!b.e))s.push(new A.eH(B.u2,d,d,A.a40(B.a2t,A.a7(a0?"Ripristina i valori automatici":"Azzera le risposte",d,d,d,d,d,d),a.gaPO()),d))
 return A.cN(s,B.aN,B.B,B.a0)}}
 A.aOl.prototype={
@@ -96591,7 +96591,7 @@ r=b.aP(m.gcP(),t.YY)
 m=A.b([],t.OW)
 for(q=t.q7,p=0;p<3;++p){o=B.CP[p]
 m.push(new A.e3(o,n,A.a7(A.bs0(o),n,n,n,n,n,n),q))}q=t.qK
-return A.cN(A.b([B.c8,A.a2Q(new A.aPI(k),m,A.cn([l.a],q),!0,q),A.Be(B.Z,n,k.gaen(),n,B.aC_,l.b),A.Be(B.Z,n,r.gae8(),B.aCq,B.aCl,s.e)],t.p),B.aN,B.B,B.a0)}}
+return A.cN(A.b([B.c8,A.a2Q(new A.aPI(k),m,A.cn([l.a],q),!0,q),A.Be(B.Z,n,k.gaen(),n,B.aC0,l.b),A.Be(B.Z,n,r.gae8(),B.aCr,B.aCm,s.e)],t.p),B.aN,B.B,B.a0)}}
 A.aPI.prototype={
 $1(a){var s=this.a,r=a.gX(a)
 A.df(s).aP($.e0(),t.C).ha("String","risk.groupSize",r.b)
@@ -96781,8 +96781,8 @@ h.push(A.a7(r,g,g,g,k,g,g))
 h.push(B.ed)
 r=A.b([],j)
 n=s.e
-if(n.length!==0)r.push(A.baa(B.AY,B.aCi,new A.aCQ(this,a,b,s)))
-r.push(A.bbL(B.a2o,B.aBK,new A.aCR(s)))
+if(n.length!==0)r.push(A.baa(B.AY,B.aCj,new A.aCQ(this,a,b,s)))
+r.push(A.bbL(B.a2o,B.aBL,new A.aCR(s)))
 h.push(A.x_(B.cY,r,B.fh,8,8))
 if(n.length===0)B.b.O(h,A.b([B.c8,A.a7("Traccia non disponibile su Camptocamp: solo il punto di partenza.",g,g,g,k,g,g)],j))
 h.push(B.aC)
@@ -96964,8 +96964,8 @@ d.push(A.b([b.b,b.a],n))}j.push(d)}j=A.aq(["type","MultiLineString","coordinates
 j=A.aq(["type","Point","coordinates",A.b([j.b,j.a],n)],p,o)}r.push(A.aq(["type","Feature","properties",i,"geometry",j],p,o))}return B.ai.nD(A.aq(["type","FeatureCollection","features",r],p,o),null)},
 $S:609}
 A.a34.prototype={
-eg(a,b){var s,r=null,q=t.UT,p=b.bk($.b2K(),q),o=b.bk($.tH(),t.TP),n=new A.aFG(A.w(a).ok,a),m=A.tP(r,B.aCc),l=o.a,k=""+l+"\xb0",j=o.b,i=""+j+" m"
-i=A.b([n.$1("Aspetto"),new A.b9(B.dY,A.a2Q(new A.aFC(b),B.a66,A.cn([p],q),!0,q),r),n.$1("Pianificazione"),A.jo(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5e(15,k,40,25,new A.aFD(b),l),r,B.aBR,r,A.a7(k,r,r,r,r,r,r),r),A.jo(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5e(20,i,2500,1500,new A.aFE(b),j),r,B.aBX,r,A.a7(i,r,r,r,r,r,r),r),n.$1("Avvertenza di sicurezza"),B.arc,A.jo(!1,r,r,r,!0,r,r,r,!0,r,B.a2z,r,r,r,r,new A.aFF(a,b),!1,r,r,r,r,r,r,r,B.aBY,r,r,r),n.$1("Dati e licenze")],t.p)
+eg(a,b){var s,r=null,q=t.UT,p=b.bk($.b2K(),q),o=b.bk($.tH(),t.TP),n=new A.aFG(A.w(a).ok,a),m=A.tP(r,B.aCd),l=o.a,k=""+l+"\xb0",j=o.b,i=""+j+" m"
+i=A.b([n.$1("Aspetto"),new A.b9(B.dY,A.a2Q(new A.aFC(b),B.a66,A.cn([p],q),!0,q),r),n.$1("Pianificazione"),A.jo(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5e(15,k,40,25,new A.aFD(b),l),r,B.aBS,r,A.a7(k,r,r,r,r,r,r),r),A.jo(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5e(20,i,2500,1500,new A.aFE(b),j),r,B.aBY,r,A.a7(i,r,r,r,r,r,r),r),n.$1("Avvertenza di sicurezza"),B.arc,A.jo(!1,r,r,r,!0,r,r,r,!0,r,B.a2z,r,r,r,r,new A.aFF(a,b),!1,r,r,r,r,r,r,r,B.aBZ,r,r,r),n.$1("Dati e licenze")],t.p)
 for(s=0;s<11;++s)i.push(A.jo(!1,r,!0,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,r,r,A.a7(B.aaf[s],r,r,r,r,r,r),r,r,r))
 i.push(B.a40)
 i.push(B.Uo)
@@ -97187,7 +97187,7 @@ A.aIt.prototype={
 $2(a,b){return b.c.bW(0,a.c)},
 $S:621}
 A.a4l.prototype={
-eg(a,b){var s=null,r=b.bk($.ne(),t.R8),q=A.tP(A.b([A.fY(s,s,B.a2L,s,s,new A.aIx(this,a,b),s,s,"Importa GPX",s)],t.p),B.aC9),p=J.aJ(r)
+eg(a,b){var s=null,r=b.bk($.ne(),t.R8),q=A.tP(A.b([A.fY(s,s,B.a2L,s,s,new A.aIx(this,a,b),s,s,"Importa GPX",s)],t.p),B.aCa),p=J.aJ(r)
 return A.ot(q,p.ga4(r)?B.aGJ:A.bbc(new A.aIy(r),p.gv(r),B.b_,new A.aIz()),s,s)},
 yQ(a,b){return this.aux(a,b)},
 aux(a,b){var s=0,r=A.A(t.H),q,p=2,o=[],n,m,l,k,j,i,h
@@ -97231,7 +97231,7 @@ $2(a,b){return new A.Dp(J.cq(this.a,b),null)},
 $S:623}
 A.a9i.prototype={
 M(a){var s=null
-return A.iz(new A.b9(B.a0X,A.cN(A.b([A.zm(B.vV,A.w(a).ax.b,s,64),B.ed,A.a7("Nessuna gita salvata",s,s,s,A.w(a).ok.w,s,s),B.aC,B.aCj],t.p),B.M,B.B,B.aj),s),s,s)}}
+return A.iz(new A.b9(B.a0X,A.cN(A.b([A.zm(B.vV,A.w(a).ax.b,s,64),B.ed,A.a7("Nessuna gita salvata",s,s,s,A.w(a).ok.w,s,s),B.aC,B.aCk],t.p),B.M,B.B,B.aj),s),s,s)}}
 A.Dp.prototype={
 eg(a,b){var s=null,r=this.e,q=A.mt(r.d).Y(0,A.mt(r.e)),p=A.a7(r.b,s,s,s,s,s,s)
 return A.jo(!1,s,s,s,!0,s,s,s,!0,s,B.a2C,s,s,s,s,new A.aY2(this,a,b),!1,s,s,s,s,s,A.a7(A.RU(q.a)+" \xb7 +"+B.d.ar(q.b)+" m \xb7 "+$.b7I().i8(r.c.C9()),s,s,s,s,s,s),s,p,s,A.fY(s,s,B.AV,s,s,new A.aY3(this,a),s,s,"Dettagli",s),s)}}
@@ -97266,11 +97266,11 @@ h=p.e
 m=A.b([l,B.ed,k,j,i,o.$2("Quota max",h==null?"quota n.d.":""+B.d.ar(h)+" m"),o.$2("Salita stimata",A.b6R(e.gPF())),B.fy,o.$2("Salita",A.RU(s.a)+" \xb7 +"+B.d.ar(s.b)+" m")],m)
 if(J.hW(r))m.push(o.$2("Discesa",A.RU(q.a)+" \xb7 \u2212"+B.d.ar(q.c)+" m"))
 m.push(B.Uo)
-m.push(A.baa(B.m8,B.aCB,new A.aIn(a,b,e)))
+m.push(A.baa(B.m8,B.aCC,new A.aIn(a,b,e)))
 m.push(B.aC)
-m.push(A.b3N(B.vW,B.aBM,new A.aIo(a,b,e)))
+m.push(A.b3N(B.vW,B.aBN,new A.aIo(a,b,e)))
 m.push(B.aC)
-m.push(A.b3N(B.a2P,B.aCh,new A.aIp(this,a,e)))
+m.push(A.b3N(B.a2P,B.aCi,new A.aIp(this,a,e)))
 m.push(B.aC)
 m.push(A.bbL(B.AX,B.UW,new A.aIq(a,e)))
 m.push(B.dI)
@@ -97340,8 +97340,8 @@ A.aIj.prototype={
 $1(a){return new A.od(this.a,null)},
 $S:136}
 A.aIi.prototype={
-$1(a){var s=null,r=A.b([A.jo(!1,s,s,s,!0,s,s,s,!0,s,B.B1,s,s,s,s,new A.aIf(a),!1,s,s,s,s,s,s,s,B.aBH,s,s,s),A.jo(!1,s,s,s,!0,s,s,s,!0,s,B.AS,s,s,s,s,new A.aIg(a),!1,s,s,s,s,s,s,s,B.aCg,s,s,s)],t.p)
-if(J.hW(this.a.e))r.push(A.jo(!1,s,s,s,!0,s,s,s,!0,s,B.B0,s,s,s,s,new A.aIh(a),!1,s,s,s,s,s,s,s,B.aCd,s,s,s))
+$1(a){var s=null,r=A.b([A.jo(!1,s,s,s,!0,s,s,s,!0,s,B.B1,s,s,s,s,new A.aIf(a),!1,s,s,s,s,s,s,s,B.aBI,s,s,s),A.jo(!1,s,s,s,!0,s,s,s,!0,s,B.AS,s,s,s,s,new A.aIg(a),!1,s,s,s,s,s,s,s,B.aCh,s,s,s)],t.p)
+if(J.hW(this.a.e))r.push(A.jo(!1,s,s,s,!0,s,s,s,!0,s,B.B0,s,s,s,s,new A.aIh(a),!1,s,s,s,s,s,s,s,B.aCe,s,s,s))
 return A.jy(!0,A.cN(r,B.M,B.B,B.aj),!1,B.Z,!0)},
 $S:625}
 A.aIf.prototype={
@@ -97355,7 +97355,7 @@ $0(){return A.cx(this.a,!1).m4(B.a1F)},
 $S:0}
 A.aIe.prototype={
 $1(a){var s=null,r=A.a7(this.a.b,s,s,s,s,s,s)
-return A.ajx(A.b([A.rz(B.xO,s,s,new A.aIc(a),s,s),A.Gv(B.aBO,new A.aId(a))],t.p),r,B.aCz)},
+return A.ajx(A.b([A.rz(B.xO,s,s,new A.aIc(a),s,s),A.Gv(B.aBP,new A.aId(a))],t.p),r,B.aCA)},
 $S:101}
 A.aIc.prototype={
 $0(){return A.cx(this.a,!1).m4(!1)},
@@ -130651,8 +130651,8 @@ B.Z0=new A.u2(null,null,null,null,null,null,null)
 B.Z=new A.aA(0,0,0,0)
 B.Z1=new A.u2(null,null,null,null,null,B.Z,null)
 B.Z2=new A.EW(null,null,null,null,null,null)
-B.aC5=new A.b0("Nessun bollettino negli ultimi 7 giorni.",null,null,null,null,null,null,null,null)
-B.Z3=new A.m5(B.a_,null,null,B.aC5,null)
+B.aC6=new A.b0("Nessun bollettino negli ultimi 7 giorni.",null,null,null,null,null,null,null,null)
+B.Z3=new A.m5(B.a_,null,null,B.aC6,null)
 B.aIy=new A.aKD(0,"material")
 B.ze=new A.yx(null,null)
 B.Z4=new A.m5(B.a_,null,null,B.ze,null)
@@ -130972,8 +130972,8 @@ B.v5=new A.WM(0,"down")
 B.bl=new A.WM(1,"start")
 B.a00=new A.WO(null)
 B.a01=new A.G3(null,null,null,null,null,null,null,null,null)
-B.aCp=new A.b0("Nessuna traccia (questionario)",null,null,null,null,null,null,null,null)
-B.a02=new A.i2(null,B.aCp,B.dM,null,t.k9)
+B.aCq=new A.b0("Nessuna traccia (questionario)",null,null,null,null,null,null,null,null)
+B.a02=new A.i2(null,B.aCq,B.dM,null,t.k9)
 B.a03=new A.G5(null,null,null,null)
 B.U=new A.b1(0)
 B.bd=new A.b1(1e5)
@@ -131445,9 +131445,9 @@ B.a3Y=new A.vb(1,"titleHeight")
 B.a3Z=new A.vb(2,"top")
 B.Bh=new A.vb(3,"center")
 B.a4_=new A.vb(4,"bottom")
-B.aCo=new A.b0("Versione",null,null,null,null,null,null,null,null)
-B.aCG=new A.b0("0.7.1",null,null,null,null,null,null,null,null)
-B.a40=new A.HI(null,B.aCo,null,B.aCG,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+B.aCp=new A.b0("Versione",null,null,null,null,null,null,null,null)
+B.aBH=new A.b0("0.7.2",null,null,null,null,null,null,null,null)
+B.a40=new A.HI(null,B.aCp,null,B.aBH,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.Bi=s(["de gen.","de febr.","de mar\xe7","d\u2019abr.","de maig","de juny","de jul.","d\u2019ag.","de set.","d\u2019oct.","de nov.","de des."],t.s)
 B.mi=s(["\u0458\u0430\u043d.","\u0444\u0435\u0432.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u0458","\u0458\u0443\u043d.","\u0458\u0443\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043f.","\u043e\u043a\u0442.","\u043d\u043e\u0435.","\u0434\u0435\u043a."],t.s)
 B.Bj=s(["{0} {1}","{0} {1}","{0} {1}","{0} {1}"],t.s)
@@ -131552,10 +131552,10 @@ B.BG=s(["\u0431.\u0437.\u0434.","\u0431.\u0437."],t.s)
 B.BH=s([B.j9,B.ja,B.j8,B.fw,B.hv],t.BC)
 B.mF=s(["tammi","helmi","maalis","huhti","touko","kes\xe4","hein\xe4","elo","syys","loka","marras","joulu"],t.s)
 B.BI=s(["I. negyed\xe9v","II. negyed\xe9v","III. negyed\xe9v","IV. negyed\xe9v"],t.s)
-B.aBS=new A.b0("Solo pendii \u2265 30\xb0",null,null,null,null,null,null,null,null)
-B.Xr=new A.e3(!0,null,B.aBS,t.Mt)
-B.aCa=new A.b0("Tutto il terreno",null,null,null,null,null,null,null,null)
-B.Xn=new A.e3(!1,null,B.aCa,t.Mt)
+B.aBT=new A.b0("Solo pendii \u2265 30\xb0",null,null,null,null,null,null,null,null)
+B.Xr=new A.e3(!0,null,B.aBT,t.Mt)
+B.aCb=new A.b0("Tutto il terreno",null,null,null,null,null,null,null,null)
+B.Xn=new A.e3(!1,null,B.aCb,t.Mt)
 B.a4k=s([B.Xr,B.Xn],A.ad("p<e3<u>>"))
 B.BJ=s(["1\xfa r\xe1ithe","2\xfa r\xe1ithe","3\xfa r\xe1ithe","4\xfa r\xe1ithe"],t.s)
 B.BK=s(["a h.mm.ss zzzz","a h.mm.ss z","a h.mm.ss","a h.mm"],t.s)
@@ -131962,18 +131962,18 @@ B.bI=s(["K1","K2","K3","K4"],t.s)
 B.kz=new A.ht(0,"system")
 B.a1N=new A.bM(57612,"MaterialIcons",!1)
 B.a2x=new A.bR(B.a1N,null,null,null,null)
-B.aCA=new A.b0("Sistema",null,null,null,null,null,null,null,null)
-B.Xo=new A.e3(B.kz,B.a2x,B.aCA,t.b6)
+B.aCB=new A.b0("Sistema",null,null,null,null,null,null,null,null)
+B.Xo=new A.e3(B.kz,B.a2x,B.aCB,t.b6)
 B.UZ=new A.ht(1,"light")
 B.a1Z=new A.bM(58234,"MaterialIcons",!1)
 B.a2p=new A.bR(B.a1Z,null,null,null,null)
-B.aCD=new A.b0("Chiaro",null,null,null,null,null,null,null,null)
-B.Xk=new A.e3(B.UZ,B.a2p,B.aCD,t.b6)
+B.aCE=new A.b0("Chiaro",null,null,null,null,null,null,null,null)
+B.Xk=new A.e3(B.UZ,B.a2p,B.aCE,t.b6)
 B.xP=new A.ht(2,"dark")
 B.a1R=new A.bM(57776,"MaterialIcons",!1)
 B.a2I=new A.bR(B.a1R,null,null,null,null)
-B.aC7=new A.b0("Scuro",null,null,null,null,null,null,null,null)
-B.Xi=new A.e3(B.xP,B.a2I,B.aC7,t.b6)
+B.aC8=new A.b0("Scuro",null,null,null,null,null,null,null,null)
+B.Xi=new A.e3(B.xP,B.a2I,B.aC8,t.b6)
 B.a66=s([B.Xo,B.Xk,B.Xi],A.ad("p<e3<ht>>"))
 B.DR=s(["KK","BK"],t.s)
 B.a68=s(["KS1","KS2","KS3","KS4"],t.s)
@@ -131987,10 +131987,10 @@ B.nX=s(["\u0b9c\u0ba9\u0bb5\u0bb0\u0bbf","\u0baa\u0bbf\u0baa\u0bcd\u0bb0\u0bb5\u
 B.DU=s(["\u0434\u0430 \u043d.\u044d.","\u043d.\u044d."],t.s)
 B.DV=s(["\xeenainte de Hristos","dup\u0103 Hristos"],t.s)
 B.a69=s([254,253,251,247,239,223,191,127],t.t)
-B.aCe=new A.b0("Salita",null,null,null,null,null,null,null,null)
-B.Xp=new A.e3(B.aJ,B.AS,B.aCe,t.uM)
-B.aBP=new A.b0("Discesa",null,null,null,null,null,null,null,null)
-B.Xl=new A.e3(B.fF,B.B0,B.aBP,t.uM)
+B.aCf=new A.b0("Salita",null,null,null,null,null,null,null,null)
+B.Xp=new A.e3(B.aJ,B.AS,B.aCf,t.uM)
+B.aBQ=new A.b0("Discesa",null,null,null,null,null,null,null,null)
+B.Xl=new A.e3(B.fF,B.B0,B.aBQ,t.uM)
 B.a6a=s([B.Xp,B.Xl],A.ad("p<e3<hE>>"))
 B.eK=s(["nedjelja","ponedjeljak","utorak","srijeda","\u010detvrtak","petak","subota"],t.s)
 B.eL=s(["\u0627\u062a\u0648\u0627\u0631","\u067e\u06cc\u0631","\u0645\u0646\u06af\u0644","\u0628\u062f\u06be","\u062c\u0645\u0639\u0631\u0627\u062a","\u062c\u0645\u0639\u06c1","\u06c1\u0641\u062a\u06c1"],t.s)
@@ -132814,16 +132814,16 @@ B.IF=s(["1\ubd84\uae30","2\ubd84\uae30","3\ubd84\uae30","4\ubd84\uae30"],t.s)
 B.bL=s(["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],t.s)
 B.aj5=s(["y MMMM d, EEEE","y MMMM d","y MMM d","d/M/yy"],t.s)
 B.a2A=new A.bR(B.vU,null,null,null,null)
-B.aCk=new A.b0("Mappa",null,null,null,null,null,null,null,null)
-B.Xm=new A.e3(0,B.a2A,B.aCk,t.lM)
+B.aCl=new A.b0("Mappa",null,null,null,null,null,null,null,null)
+B.Xm=new A.e3(0,B.a2A,B.aCl,t.lM)
 B.a2j=new A.bM(984418,"MaterialIcons",!1)
 B.a2H=new A.bR(B.a2j,null,null,null,null)
-B.aBJ=new A.b0("Satellite",null,null,null,null,null,null,null,null)
-B.Xj=new A.e3(1,B.a2H,B.aBJ,t.lM)
+B.aBK=new A.b0("Satellite",null,null,null,null,null,null,null,null)
+B.Xj=new A.e3(1,B.a2H,B.aBK,t.lM)
 B.a1L=new A.bM(57399,"MaterialIcons",!1)
 B.a2q=new A.bR(B.a1L,null,null,null,null)
-B.aCu=new A.b0("Inverno",null,null,null,null,null,null,null,null)
-B.Xq=new A.e3(2,B.a2q,B.aCu,t.lM)
+B.aCv=new A.b0("Inverno",null,null,null,null,null,null,null,null)
+B.Xq=new A.e3(2,B.a2q,B.aCv,t.lM)
 B.aj6=s([B.Xm,B.Xj,B.Xq],A.ad("p<e3<n>>"))
 B.IG=s(["\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 1","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 2","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 3","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 4"],t.s)
 B.ajf=s([8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,9,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8],t.t)
@@ -135006,20 +135006,20 @@ B.arb=new A.o8(3,"aspect")
 B.UU=new A.b0("Guideme mostra il terreno e il bollettino valanghe ufficiale per aiutarti a pianificare. Non decide se un pendio \xe8 sicuro: la responsabilit\xe0 delle scelte in montagna resta tua.",null,null,null,null,null,null,null,null)
 B.arc=new A.b9(B.dY,B.UU,null)
 B.a0N=new A.aA(16,8,16,16)
-B.aBU=new A.b0("Scarica le zone per usare mappa, terreno e analisi senza rete.",null,null,null,null,null,null,null,null)
-B.ard=new A.b9(B.a0N,B.aBU,null)
+B.aBV=new A.b0("Scarica le zone per usare mappa, terreno e analisi senza rete.",null,null,null,null,null,null,null,null)
+B.ard=new A.b9(B.a0N,B.aBV,null)
 B.a0x=new A.aA(0,0,0,4)
 B.uj=new A.yx(2,null)
 B.aw3=new A.e9(14,14,B.uj,null)
 B.cG=new A.e9(8,null,null,null)
-B.aCy=new A.b0("Calcolo del percorso\u2026",null,null,null,null,null,null,null,null)
-B.a60=s([B.aw3,B.cG,B.aCy],t.p)
+B.aCz=new A.b0("Calcolo del percorso\u2026",null,null,null,null,null,null,null,null)
+B.a60=s([B.aw3,B.cG,B.aCz],t.p)
 B.ats=new A.rf(B.aV,B.jY,B.a0,B.M,null,B.cI,null,0,B.a60,null)
 B.are=new A.b9(B.a0x,B.ats,null)
 B.aw4=new A.e9(18,18,B.uj,null)
 B.xC=new A.e9(12,null,null,null)
-B.aC8=new A.b0("Analisi della traccia\u2026",null,null,null,null,null,null,null,null)
-B.a5L=s([B.aw4,B.xC,B.aC8],t.p)
+B.aC9=new A.b0("Analisi della traccia\u2026",null,null,null,null,null,null,null,null)
+B.a5L=s([B.aw4,B.xC,B.aC9],t.p)
 B.atr=new A.rf(B.aV,B.B,B.a0,B.M,null,B.cI,null,0,B.a5L,null)
 B.arf=new A.b9(B.hz,B.atr,null)
 B.arg=new A.IG(null)
@@ -135135,8 +135135,8 @@ B.iu=new A.AI(1,"doNotPop")
 B.T5=new A.AI(2,"bubble")
 B.kb=new A.jx(null,null)
 B.a2J=new A.bR(B.m6,18,null,null,null)
-B.aBV=new A.b0("Impossibile scaricare il bollettino.",null,null,null,null,null,null,null,null)
-B.aji=s([B.a2J,B.cG,B.aBV],t.p)
+B.aBW=new A.b0("Impossibile scaricare il bollettino.",null,null,null,null,null,null,null,null)
+B.aji=s([B.a2J,B.cG,B.aBW],t.p)
 B.atq=new A.rf(B.aV,B.B,B.aj,B.M,null,B.cI,null,0,B.aji,null)
 B.aw5=new A.e9(16,16,B.uj,null)
 B.abS=s([B.aw5,B.cG,B.UV],t.p)
@@ -135440,16 +135440,16 @@ B.awi=new A.mN(3,"hide")
 B.aIu=new A.mN(4,"remove")
 B.awj=new A.mN(5,"timeout")
 B.awk=new A.B3(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.aCn=new A.b0("Link copiato",null,null,null,null,null,null,null,null)
-B.awl=new A.lp(B.aCn,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
-B.aC6=new A.b0("Gita eliminata",null,null,null,null,null,null,null,null)
-B.awm=new A.lp(B.aC6,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
-B.aBI=new A.b0("Gita salvata",null,null,null,null,null,null,null,null)
-B.awn=new A.lp(B.aBI,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
-B.aCm=new A.b0("File GPX non valido.",null,null,null,null,null,null,null,null)
-B.awo=new A.lp(B.aCm,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
-B.aCt=new A.b0("I download offline arriveranno con la mappa.",null,null,null,null,null,null,null,null)
-B.awp=new A.lp(B.aCt,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
+B.aCo=new A.b0("Link copiato",null,null,null,null,null,null,null,null)
+B.awl=new A.lp(B.aCo,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
+B.aC7=new A.b0("Gita eliminata",null,null,null,null,null,null,null,null)
+B.awm=new A.lp(B.aC7,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
+B.aBJ=new A.b0("Gita salvata",null,null,null,null,null,null,null,null)
+B.awn=new A.lp(B.aBJ,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
+B.aCn=new A.b0("File GPX non valido.",null,null,null,null,null,null,null,null)
+B.awo=new A.lp(B.aCn,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
+B.aCu=new A.b0("I download offline arriveranno con la mappa.",null,null,null,null,null,null,null,null)
+B.awp=new A.lp(B.aCu,null,null,null,null,null,null,null,null,null,null,null,null,B.es,!1,null,null,null,B.a8,null)
 B.xF=new A.KB(0,"permissive")
 B.awq=new A.KB(1,"normal")
 B.awr=new A.KB(2,"forced")
@@ -135833,51 +135833,51 @@ B.aBE=new A.b0("Nuova gita",null,null,null,null,null,null,null,null)
 B.aBF=new A.b0("Offline",null,null,null,null,null,null,null,null)
 B.US=new A.b0("Bollettino valanghe",null,null,null,null,null,null,null,null)
 B.aBG=new A.b0("Non scaricata",null,null,null,null,null,null,null,null)
-B.aBH=new A.b0("Gita completa",null,null,null,null,null,null,null,null)
+B.aBI=new A.b0("Gita completa",null,null,null,null,null,null,null,null)
 B.UT=new A.b0("Ultimo",null,null,null,null,null,null,null,null)
-B.aBK=new A.b0("Camptocamp",null,null,null,null,null,null,null,null)
-B.aBL=new A.b0("Segui il terreno",null,null,null,null,null,null,null,null)
-B.aBM=new A.b0("Analizza rischio",null,null,null,null,null,null,null,null)
-B.aBN=new A.b0("Neve bagnata",null,null,null,null,null,null,null,null)
-B.aBO=new A.b0("Elimina",null,null,null,null,null,null,null,null)
-B.aBQ=new A.b0("Rischio",null,null,null,null,null,null,null,null)
-B.aBR=new A.b0("Pendenza minima da segnalare",null,null,null,null,null,null,null,null)
-B.aBT=new A.b0("Esci",null,null,null,null,null,null,null,null)
-B.aBW=new A.b0("Itinerari (Camptocamp)",null,null,null,null,null,null,null,null)
-B.aBX=new A.b0("Limite del bosco",null,null,null,null,null,null,null,null)
-B.aBY=new A.b0("Guida rapida",null,null,null,null,null,null,null,null)
-B.aBZ=new A.b0("Dettagli",null,null,null,null,null,null,null,null)
-B.aC_=new A.b0("Distanze di sicurezza (\u2265 10 m in salita)",null,null,null,null,null,null,null,null)
-B.aC0=new A.b0("Scarica",null,null,null,null,null,null,null,null)
-B.aC1=new A.b0("Mostra sulla mappa a tratti",null,null,null,null,null,null,null,null)
-B.aC2=new A.b0("Pendii \u2265 30\xb0 con esposizione e quota dei problemi del giorno",null,null,null,null,null,null,null,null)
-B.aC3=new A.b0("Nome della gita",null,null,null,null,null,null,null,null)
+B.aBL=new A.b0("Camptocamp",null,null,null,null,null,null,null,null)
+B.aBM=new A.b0("Segui il terreno",null,null,null,null,null,null,null,null)
+B.aBN=new A.b0("Analizza rischio",null,null,null,null,null,null,null,null)
+B.aBO=new A.b0("Neve bagnata",null,null,null,null,null,null,null,null)
+B.aBP=new A.b0("Elimina",null,null,null,null,null,null,null,null)
+B.aBR=new A.b0("Rischio",null,null,null,null,null,null,null,null)
+B.aBS=new A.b0("Pendenza minima da segnalare",null,null,null,null,null,null,null,null)
+B.aBU=new A.b0("Esci",null,null,null,null,null,null,null,null)
+B.aBX=new A.b0("Itinerari (Camptocamp)",null,null,null,null,null,null,null,null)
+B.aBY=new A.b0("Limite del bosco",null,null,null,null,null,null,null,null)
+B.aBZ=new A.b0("Guida rapida",null,null,null,null,null,null,null,null)
+B.aC_=new A.b0("Dettagli",null,null,null,null,null,null,null,null)
+B.aC0=new A.b0("Distanze di sicurezza (\u2265 10 m in salita)",null,null,null,null,null,null,null,null)
+B.aC1=new A.b0("Scarica",null,null,null,null,null,null,null,null)
+B.aC2=new A.b0("Mostra sulla mappa a tratti",null,null,null,null,null,null,null,null)
+B.aC3=new A.b0("Pendii \u2265 30\xb0 con esposizione e quota dei problemi del giorno",null,null,null,null,null,null,null,null)
+B.aC4=new A.b0("Nome della gita",null,null,null,null,null,null,null,null)
 B.xO=new A.b0("Annulla",null,null,null,null,null,null,null,null)
-B.aC4=new A.b0("Correggi a mano i valori calcolati",null,null,null,null,null,null,null,null)
-B.aC9=new A.b0("Gite",null,null,null,null,null,null,null,null)
+B.aC5=new A.b0("Correggi a mano i valori calcolati",null,null,null,null,null,null,null,null)
+B.aCa=new A.b0("Gite",null,null,null,null,null,null,null,null)
 B.UW=new A.b0("Modifica",null,null,null,null,null,null,null,null)
 B.UX=new A.b0("Storico 7 giorni",null,null,null,null,null,null,null,null)
-B.aCb=new A.b0("Riprova",null,null,null,null,null,null,null,null)
-B.aCc=new A.b0("Impostazioni",null,null,null,null,null,null,null,null)
-B.aCd=new A.b0("Solo discesa",null,null,null,null,null,null,null,null)
-B.aCf=new A.b0("Nessun problema indicato",null,null,null,null,null,null,null,null)
-B.aCg=new A.b0("Solo salita",null,null,null,null,null,null,null,null)
-B.aCh=new A.b0("Invia a Garmin (GPX)",null,null,null,null,null,null,null,null)
-B.aCi=new A.b0("Importa nelle mie gite",null,null,null,null,null,null,null,null)
+B.aCc=new A.b0("Riprova",null,null,null,null,null,null,null,null)
+B.aCd=new A.b0("Impostazioni",null,null,null,null,null,null,null,null)
+B.aCe=new A.b0("Solo discesa",null,null,null,null,null,null,null,null)
+B.aCg=new A.b0("Nessun problema indicato",null,null,null,null,null,null,null,null)
+B.aCh=new A.b0("Solo salita",null,null,null,null,null,null,null,null)
+B.aCi=new A.b0("Invia a Garmin (GPX)",null,null,null,null,null,null,null,null)
+B.aCj=new A.b0("Importa nelle mie gite",null,null,null,null,null,null,null,null)
 B.UY=new A.b0("Salva",null,null,null,null,null,null,null,null)
-B.aCj=new A.b0("Le gite che pianifichi sulla mappa compariranno qui.",null,null,B.dJ,null,null,null,null,null)
-B.aCl=new A.b0("Pendii molto frequentati (tracciati)",null,null,null,null,null,null,null,null)
-B.aCq=new A.b0("Fattore di esposizione alternativo (Fr 2), non calcolabile dalla traccia",null,null,null,null,null,null,null,null)
-B.aCr=new A.b0("Colore del pericolo massimo di ogni zona",null,null,null,null,null,null,null,null)
-B.aCs=new A.b0("Ho capito",null,null,null,null,null,null,null,null)
-B.aCv=new A.b0("Rischio \xb7 metodo di riduzione",null,null,null,null,null,null,null,null)
-B.aCw=new A.b0("Gite di scialpinismo colorate con il rischio del giorno",null,null,null,null,null,null,null,null)
-B.aCx=new A.b0("Zone del bollettino",null,null,null,null,null,null,null,null)
-B.aCz=new A.b0("Eliminare questa gita?",null,null,null,null,null,null,null,null)
-B.aCB=new A.b0("Mostra sulla mappa",null,null,null,null,null,null,null,null)
-B.aCC=new A.b0("Salta",null,null,null,null,null,null,null,null)
-B.aCE=new A.b0("Solo se sul posto o dal bollettino sai qualcosa che la traccia non dice",null,null,null,null,null,null,null,null)
-B.aCF=new A.b0("Evita i pendii critici del bollettino",null,null,null,null,null,null,null,null)
+B.aCk=new A.b0("Le gite che pianifichi sulla mappa compariranno qui.",null,null,B.dJ,null,null,null,null,null)
+B.aCm=new A.b0("Pendii molto frequentati (tracciati)",null,null,null,null,null,null,null,null)
+B.aCr=new A.b0("Fattore di esposizione alternativo (Fr 2), non calcolabile dalla traccia",null,null,null,null,null,null,null,null)
+B.aCs=new A.b0("Colore del pericolo massimo di ogni zona",null,null,null,null,null,null,null,null)
+B.aCt=new A.b0("Ho capito",null,null,null,null,null,null,null,null)
+B.aCw=new A.b0("Rischio \xb7 metodo di riduzione",null,null,null,null,null,null,null,null)
+B.aCx=new A.b0("Gite di scialpinismo colorate con il rischio del giorno",null,null,null,null,null,null,null,null)
+B.aCy=new A.b0("Zone del bollettino",null,null,null,null,null,null,null,null)
+B.aCA=new A.b0("Eliminare questa gita?",null,null,null,null,null,null,null,null)
+B.aCC=new A.b0("Mostra sulla mappa",null,null,null,null,null,null,null,null)
+B.aCD=new A.b0("Salta",null,null,null,null,null,null,null,null)
+B.aCF=new A.b0("Solo se sul posto o dal bollettino sai qualcosa che la traccia non dice",null,null,null,null,null,null,null,null)
+B.aCG=new A.b0("Evita i pendii critici del bollettino",null,null,null,null,null,null,null,null)
 B.aqH=new A.i(0.056,0.024)
 B.aqW=new A.i(0.108,0.3085)
 B.aqE=new A.i(0.198,0.541)
