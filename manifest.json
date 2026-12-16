@@ -1,0 +1,36 @@
+{
+    "name": "Guideme",
+    "short_name": "Guideme",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0F2A3A",
+    "theme_color": "#2E6F95",
+    "description": "Scialpinismo in Valle d'Aosta: bollettino valanghe, pendenze, gite e analisi del rischio.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "lang": "it"
+}

@@ -1,0 +1,66 @@
+{
+  "format": "guideme-terrain-classes-v1",
+  "width": 3600,
+  "height": 2406,
+  "west": 6.791187600000001,
+  "east": 7.9497892,
+  "south": 45.4570323,
+  "north": 45.9976,
+  "rows": "web-mercator",
+  "encoding": {
+    "slopeClass": [
+      0,
+      2
+    ],
+    "aspect": [
+      2,
+      3
+    ],
+    "elevationBand100m": [
+      5,
+      6
+    ],
+    "zone": [
+      11,
+      5
+    ]
+  },
+  "slopeLimitsDeg": [
+    30.0,
+    35.0,
+    40.0
+  ],
+  "slopeFile": {
+    "name": "terrain_slope.bin.gz",
+    "encoding": "uint8 slope in whole degrees, 255 = outside the zones"
+  },
+  "zones": [
+    "IT-23-AO-01",
+    "IT-23-AO-02",
+    "IT-23-AO-03",
+    "IT-23-AO-04",
+    "IT-23-AO-05",
+    "IT-23-AO-06",
+    "IT-23-AO-07",
+    "IT-23-AO-08",
+    "IT-23-AO-09",
+    "IT-23-AO-10",
+    "IT-23-AO-11",
+    "IT-23-AO-12",
+    "IT-23-AO-13",
+    "IT-23-AO-14",
+    "IT-23-AO-15",
+    "IT-23-AO-16",
+    "IT-23-AO-17",
+    "IT-23-AO-18",
+    "IT-23-AO-19",
+    "IT-23-AO-20",
+    "IT-23-AO-21",
+    "IT-23-AO-22",
+    "IT-23-AO-23",
+    "IT-23-AO-24",
+    "IT-23-AO-25",
+    "IT-23-AO-26"
+  ],
+  "source": "Copernicus DEM GLO-30 (DLR / Airbus, provided under COPERNICUS by the EU and ESA)"
+}
