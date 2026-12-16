@@ -1,0 +1,48 @@
+{
+  "format": "guideme-terrain-classes-v1",
+  "width": 2256,
+  "height": 4096,
+  "west": 6.15216,
+  "east": 7.19541,
+  "south": 45.092870000000005,
+  "north": 46.414359999999995,
+  "rows": "web-mercator",
+  "encoding": {
+    "slopeClass": [
+      0,
+      2
+    ],
+    "aspect": [
+      2,
+      3
+    ],
+    "elevationBand100m": [
+      5,
+      6
+    ],
+    "zone": [
+      11,
+      5
+    ]
+  },
+  "slopeLimitsDeg": [
+    30.0,
+    35.0,
+    40.0
+  ],
+  "slopeFile": {
+    "name": "terrain_fr_slope.bin.gz",
+    "encoding": "uint8 slope in whole degrees, 255 = outside the zones"
+  },
+  "zones": [
+    "FR-01",
+    "FR-02",
+    "FR-03",
+    "FR-05",
+    "FR-06",
+    "FR-09",
+    "FR-10",
+    "FR-11"
+  ],
+  "source": "Copernicus DEM GLO-30 (DLR / Airbus, provided under COPERNICUS by the EU and ESA)"
+}
