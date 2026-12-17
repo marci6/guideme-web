@@ -23068,15 +23068,15 @@ bgl(a,b,c,d,e,f,g){var s=A.b_G(c),r=A.b_G(f),q=B.dP.dM(b)
 return"https://sh.dataspace.copernicus.eu/ogc/wms/63faee5c-9e6a-4d1e-b95a-2a6ed52f4b41?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=TRUE-COLOR-S2L2A&CRS=EPSG:3857&BBOX="+a+"&WIDTH="+g+"&HEIGHT="+d+"&FORMAT=image/webp&TRANSPARENT=true&TIME="+s+"/"+r+"&MAXCC="+e+"&PRIORITY=leastCC&EVALSCRIPT="+A.kK(1,B.yL.gR6().dM(q),B.ae,!0)},
 bw5(){var s=new A.aZo(),r=new A.aZp()
 return A.n(s.$1(6.79))+","+A.n(r.$1(45.46))+","+A.n(s.$1(7.95))+","+A.n(r.$1(46))},
-b6C(a,b,c,d,e,f){var s='//VERSION=3\nfunction setup() {\n  return {\n    input: [{ bands: ["B02", "B03", "B04", "SCL", "dataMask"] }],\n    output: { bands: 4 },\n    mosaicking: "ORBIT"\n  };\n}\nfunction preProcessScenes(c) {\n  c.scenes.orbits.sort(function (a, b) {\n    return new Date(b.dateFrom) - new Date(a.dateFrom);\n  });\n  c.scenes.orbits = c.scenes.orbits.slice(0, 8);\n  return c;\n}\nfunction t(r) { return Math.pow(Math.min(Math.max(r / 1.15, 0), 1), 0.6); }\nfunction evaluatePixel(ss, scenes) {\n  var clear = -1, clearT = 0, any = -1, anyT = 0;\n  for (var i = 0; i < ss.length; i++) {\n    var s = ss[i];\n    if (s.dataMask === 0) continue;\n    var d = Date.parse(scenes[i].dateFrom);\n    if (any < 0 || d > anyT) { any = i; anyT = d; }\n    var c = s.SCL;\n    if (c === 0 || c === 1 || c === 3 || c === 8 || c === 9 || c === 10) continue;\n    if (clear < 0 || d > clearT) { clear = i; clearT = d; }\n  }\n  var k = clear >= 0 ? clear : any;\n  if (k < 0) return [0, 0, 0, 0];\n  var b = ss[k];\n  return [t(b.B04), t(b.B03), t(b.B02), 1];\n}\n',r='//VERSION=3\nfunction setup() {\n  return { input: ["B02", "B03", "B04", "dataMask"], output: { bands: 4 } };\n}\nfunction t(r) { return Math.pow(Math.min(Math.max(r / 1.15, 0), 1), 0.6); }\nfunction evaluatePixel(s) { return [t(s.B04), t(s.B03), t(s.B02), s.dataMask]; }\n',q=A.bgl("{bbox-epsg-3857}",a?s:r,c,512,e,f,512),p=A.bw5()
-return new A.hv(d,c,"Sentinel-2",q,512,15,b,A.bgl(p,a?s:r,c,160,e,f,240),null,1)},
+b6C(a,b,c,d,e){var s='//VERSION=3\nfunction setup() {\n  return { input: ["B02", "B03", "B04", "dataMask"], output: { bands: 4 } };\n}\nfunction t(r) { return Math.pow(Math.min(Math.max(r / 1.15, 0), 1), 0.6); }\nfunction evaluatePixel(s) { return [t(s.B04), t(s.B03), t(s.B02), s.dataMask]; }\n',r=A.bgl("{bbox-epsg-3857}",s,b,512,d,e,512),q=A.bw5()
+return new A.hv(c,b,"Sentinel-2",r,512,13,a,A.bgl(q,s,b,160,d,e,240),null,1)},
 b0A(a,b){var s=30
 return A.bzI(a,b)},
 bzI(b5,b6){var s=0,r=A.z(t.ph),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4
 var $async$b0A=A.A(function(b7,b8){if(b7===1){o.push(b8)
 s=p}for(;;)switch(s){case 0:b1=30
 b2=A.kW(A.eP(b6),A.dU(b6),A.fI(b6),0,0,0,0)
-b3=A.b([A.b6C(!0,null,b2.pO(-864e9),"last10",90,b2),A.b6C(!0,null,b2.pO(-2592e9),"last30",90,b2)],t.M4)
+b3=A.b([A.b6C(null,b2.pO(-864e9),"last10",40,b2),A.b6C(null,b2.pO(-2592e9),"last30",30,b2)],t.M4)
 p=4
 n=null
 m=null
@@ -23113,7 +23113,7 @@ a1=a6
 a2=J.b8J(a1,new A.b0D())/J.ce(a1)
 if(a2>70)continue
 a3=A.b3B(A.n(a0)+"T00:00:00Z")
-J.dN(b3,A.b6C(!1,a2,a3,"day-"+A.n(a0),100,a3))}}p=2
+J.dN(b3,A.b6C(a2,a3,"day-"+A.n(a0),100,a3))}}p=2
 s=6
 break
 case 4:p=3
@@ -94598,7 +94598,7 @@ A.aew.prototype={
 ei(a,b){var s=this,r=null,q=s.e,p=A.mu(q.d).Y(0,A.mu(q.e)),o=A.B(a).ok,n=t.p,m=A.b([A.cv(A.b([A.fy(A.a7(q.b,1,B.bu,r,o.w,r,r),1),A.fC(r,r,B.m9,r,r,new A.aWm(b),r,r,"Chiudi traccia",r)],n),B.L,B.B,B.a_,0),A.a7(A.RV(p.a)+" \xb7 +"+B.d.ap(p.b)+" m \xb7 "+A.b6Z(q.gPG()),r,r,r,o.z,r,r)],n),l=b.bk($.ajb(),t.On)
 l=l==null?r:l.a
 if(l===q.a)m.push(A.a7("Verde: Rr \u2264 1 \xb7 Rosso: Rr > 1",r,r,r,o.Q,r,r))
-m.push(A.x1(B.cY,A.b([A.a44(B.AV,B.aC1,new A.aWn(s,a)),A.a44(B.vX,B.aBS,new A.aWo(s,a,b)),A.a44(B.AX,B.UW,new A.aWp(s,a))],n),B.fh,0,0))
+m.push(A.x1(B.cY,A.b([A.a44(B.AV,B.aC1,new A.aWn(s,a)),A.a44(B.vX,B.aBT,new A.aWo(s,a,b)),A.a44(B.AX,B.UW,new A.aWp(s,a))],n),B.fh,0,0))
 return A.Tw(new A.b9(B.a0Q,A.cO(m,B.aN,B.B,B.aj),r),4,r)}}
 A.aWm.prototype={
 $0(){var s=this.a
@@ -95419,7 +95419,7 @@ A.aKu.prototype={
 $1(a){return B.yH},
 $S:206}
 A.ags.prototype={
-ei(a,b){var s,r,q,p=null,o=b.bk($.b8A(),t.ak),n=b.bk($.b2S(),t.p9),m=A.B(a).ok.Q,l=A.mc("EEE d MMM","it"),k=A.a7("Immagine recente: periodo (ogni punto dal passaggio pi\xf9 recente senza nuvole) o singolo giorno",p,p,p,m,p,p)
+ei(a,b){var s,r,q,p=null,o=b.bk($.b8A(),t.ak),n=b.bk($.b2S(),t.p9),m=A.B(a).ok.Q,l=A.mc("EEE d MMM","it"),k=A.a7("Immagine recente: periodo (meno nuvole in cima) o singolo giorno",p,p,p,m,p,p)
 A:{s=o.gp()
 if(s!=null)r=J.em(s==null?t.ph.a(s):s)
 else r=!1
@@ -96129,7 +96129,7 @@ $0(){return this.a.x.G(0,this.b.a[1])},
 $S:0}
 A.aSR.prototype={
 $1(a){var s=null
-return A.ajz(A.b([A.rC(B.xO,s,s,new A.aSP(a),s,s),A.Gv(B.aBV,new A.aSQ(a))],t.p),s,B.aBE)},
+return A.ajz(A.b([A.rC(B.xO,s,s,new A.aSP(a),s,s),A.Gv(B.aBW,new A.aSQ(a))],t.p),s,B.aBE)},
 $S:106}
 A.aSP.prototype={
 $0(){return A.ct(this.a,!1).m4(!1)},
@@ -96688,7 +96688,7 @@ f=A.b([],t.gA)
 for(e=t.Rd,n=0;n<5;++n){i=B.ak_[n]
 if(i!==B.rO)f.push(new A.i2(i,A.a7(A.bsd(i),d,d,d,d,d,d),B.dM,d,e))}j=A.ba3(!0,f,new A.aOp(a),j,t.zS)
 f=b.d==null
-s=A.b([s,q,l,k,g,j,A.Bf(B.Z,d,a.gaex(),A.a7(f?"Dal bollettino":"modificato",d,d,d,d,d,d),B.aBP,p.e)],r)
+s=A.b([s,q,l,k,g,j,A.Bf(B.Z,d,a.gaex(),A.a7(f?"Dal bollettino":"modificato",d,d,d,d,d,d),B.aBQ,p.e)],r)
 if(!(c&&o&&h&&f&&!b.e))s.push(new A.eH(B.u3,d,d,A.a44(B.a2u,A.a7(a0?"Ripristina i valori automatici":"Azzera le risposte",d,d,d,d,d,d),a.gaPO()),d))
 return A.cO(s,B.aN,B.B,B.a_)}}
 A.aOq.prototype={
@@ -97097,7 +97097,7 @@ j=A.ap(["type","Point","coordinates",A.b([j.b,j.a],n)],p,o)}r.push(A.ap(["type",
 $S:611}
 A.a37.prototype={
 ei(a,b){var s,r=null,q=t.UT,p=b.bk($.b2R(),q),o=b.bk($.tK(),t.TP),n=new A.aFL(A.B(a).ok,a),m=A.tS(r,B.aCf),l=o.a,k=""+l+"\xb0",j=o.b,i=""+j+" m"
-i=A.b([n.$1("Aspetto"),new A.b9(B.dY,A.a2T(new A.aFH(b),B.a68,A.cn([p],q),!0,q),r),n.$1("Pianificazione"),A.jp(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5m(15,k,40,25,new A.aFI(b),l),r,B.aBT,r,A.a7(k,r,r,r,r,r,r),r),A.jp(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5m(20,i,2500,1500,new A.aFJ(b),j),r,B.aC_,r,A.a7(i,r,r,r,r,r,r),r),n.$1("Avvertenza di sicurezza"),B.are,A.jp(!1,r,r,r,!0,r,r,r,!0,r,B.a2A,r,r,r,r,new A.aFK(a,b),!1,r,r,r,r,r,r,r,B.aC0,r,r,r),n.$1("Dati e licenze")],t.p)
+i=A.b([n.$1("Aspetto"),new A.b9(B.dY,A.a2T(new A.aFH(b),B.a68,A.cn([p],q),!0,q),r),n.$1("Pianificazione"),A.jp(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5m(15,k,40,25,new A.aFI(b),l),r,B.aBU,r,A.a7(k,r,r,r,r,r,r),r),A.jp(!1,r,r,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,A.b5m(20,i,2500,1500,new A.aFJ(b),j),r,B.aC_,r,A.a7(i,r,r,r,r,r,r),r),n.$1("Avvertenza di sicurezza"),B.are,A.jp(!1,r,r,r,!0,r,r,r,!0,r,B.a2A,r,r,r,r,new A.aFK(a,b),!1,r,r,r,r,r,r,r,B.aC0,r,r,r),n.$1("Dati e licenze")],t.p)
 for(s=0;s<11;++s)i.push(A.jp(!1,r,!0,r,!0,r,r,r,!0,r,r,r,r,r,r,r,!1,r,r,r,r,r,r,r,A.a7(B.aah[s],r,r,r,r,r,r),r,r,r))
 i.push(B.a41)
 i.push(B.Uo)
@@ -97487,7 +97487,7 @@ $0(){return A.ct(this.a,!1).m4(B.a1F)},
 $S:0}
 A.aIj.prototype={
 $1(a){var s=null,r=A.a7(this.a.b,s,s,s,s,s,s)
-return A.ajz(A.b([A.rC(B.xO,s,s,new A.aIh(a),s,s),A.Gv(B.aBQ,new A.aIi(a))],t.p),r,B.aCC)},
+return A.ajz(A.b([A.rC(B.xO,s,s,new A.aIh(a),s,s),A.Gv(B.aBR,new A.aIi(a))],t.p),r,B.aCC)},
 $S:106}
 A.aIh.prototype={
 $0(){return A.ct(this.a,!1).m4(!1)},
@@ -131607,8 +131607,8 @@ B.a4_=new A.vd(2,"top")
 B.Bh=new A.vd(3,"center")
 B.a40=new A.vd(4,"bottom")
 B.aCr=new A.b0("Versione",null,null,null,null,null,null,null,null)
-B.aBX=new A.b0("0.7.5",null,null,null,null,null,null,null,null)
-B.a41=new A.HI(null,B.aCr,null,B.aBX,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
+B.aBP=new A.b0("0.7.6",null,null,null,null,null,null,null,null)
+B.a41=new A.HI(null,B.aCr,null,B.aBP,null,null,null,null,null,null,!0,null,null,!1,null,null,null,!1,null,null,null,null,null,null,null,null,!0,null,null)
 B.Bi=s(["de gen.","de febr.","de mar\xe7","d\u2019abr.","de maig","de juny","de jul.","d\u2019ag.","de set.","d\u2019oct.","de nov.","de des."],t.s)
 B.mj=s(["\u0458\u0430\u043d.","\u0444\u0435\u0432.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u0458","\u0458\u0443\u043d.","\u0458\u0443\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043f.","\u043e\u043a\u0442.","\u043d\u043e\u0435.","\u0434\u0435\u043a."],t.s)
 B.Bj=s(["{0} {1}","{0} {1}","{0} {1}","{0} {1}"],t.s)
@@ -131713,8 +131713,8 @@ B.BG=s(["\u0431.\u0437.\u0434.","\u0431.\u0437."],t.s)
 B.BH=s([B.ja,B.jb,B.j9,B.fw,B.hw],t.BC)
 B.mG=s(["tammi","helmi","maalis","huhti","touko","kes\xe4","hein\xe4","elo","syys","loka","marras","joulu"],t.s)
 B.BI=s(["I. negyed\xe9v","II. negyed\xe9v","III. negyed\xe9v","IV. negyed\xe9v"],t.s)
-B.aBU=new A.b0("Solo pendii \u2265 30\xb0",null,null,null,null,null,null,null,null)
-B.Xr=new A.e3(!0,null,B.aBU,t.Mt)
+B.aBV=new A.b0("Solo pendii \u2265 30\xb0",null,null,null,null,null,null,null,null)
+B.Xr=new A.e3(!0,null,B.aBV,t.Mt)
 B.aCd=new A.b0("Tutto il terreno",null,null,null,null,null,null,null,null)
 B.Xn=new A.e3(!1,null,B.aCd,t.Mt)
 B.a4l=s([B.Xr,B.Xn],A.ad("p<e3<u>>"))
@@ -132151,8 +132151,8 @@ B.DV=s(["\xeenainte de Hristos","dup\u0103 Hristos"],t.s)
 B.a6b=s([254,253,251,247,239,223,191,127],t.t)
 B.aCh=new A.b0("Salita",null,null,null,null,null,null,null,null)
 B.Xp=new A.e3(B.aJ,B.AS,B.aCh,t.uM)
-B.aBR=new A.b0("Discesa",null,null,null,null,null,null,null,null)
-B.Xl=new A.e3(B.fF,B.B0,B.aBR,t.uM)
+B.aBS=new A.b0("Discesa",null,null,null,null,null,null,null,null)
+B.Xl=new A.e3(B.fF,B.B0,B.aBS,t.uM)
 B.a6c=s([B.Xp,B.Xl],A.ad("p<e3<hE>>"))
 B.eK=s(["nedjelja","ponedjeljak","utorak","srijeda","\u010detvrtak","petak","subota"],t.s)
 B.eL=s(["\u0627\u062a\u0648\u0627\u0631","\u067e\u06cc\u0631","\u0645\u0646\u06af\u0644","\u0628\u062f\u06be","\u062c\u0645\u0639\u0631\u0627\u062a","\u062c\u0645\u0639\u06c1","\u06c1\u0641\u062a\u06c1"],t.s)
@@ -135168,8 +135168,8 @@ B.ard=new A.o8(3,"aspect")
 B.UU=new A.b0("Guideme mostra il terreno e il bollettino valanghe ufficiale per aiutarti a pianificare. Non decide se un pendio \xe8 sicuro: la responsabilit\xe0 delle scelte in montagna resta tua.",null,null,null,null,null,null,null,null)
 B.are=new A.b9(B.dY,B.UU,null)
 B.a0N=new A.aA(16,8,16,16)
-B.aBW=new A.b0("Scarica le zone per usare mappa, terreno e analisi senza rete.",null,null,null,null,null,null,null,null)
-B.arf=new A.b9(B.a0N,B.aBW,null)
+B.aBX=new A.b0("Scarica le zone per usare mappa, terreno e analisi senza rete.",null,null,null,null,null,null,null,null)
+B.arf=new A.b9(B.a0N,B.aBX,null)
 B.a0x=new A.aA(0,0,0,4)
 B.uk=new A.yx(2,null)
 B.aw5=new A.e9(14,14,B.uk,null)
@@ -136000,11 +136000,11 @@ B.UT=new A.b0("Ultimo",null,null,null,null,null,null,null,null)
 B.aBM=new A.b0("Camptocamp",null,null,null,null,null,null,null,null)
 B.aBN=new A.b0("Segui il terreno",null,null,null,null,null,null,null,null)
 B.aBO=new A.b0("Analizza rischio",null,null,null,null,null,null,null,null)
-B.aBP=new A.b0("Neve bagnata",null,null,null,null,null,null,null,null)
-B.aBQ=new A.b0("Elimina",null,null,null,null,null,null,null,null)
-B.aBS=new A.b0("Rischio",null,null,null,null,null,null,null,null)
-B.aBT=new A.b0("Pendenza minima da segnalare",null,null,null,null,null,null,null,null)
-B.aBV=new A.b0("Esci",null,null,null,null,null,null,null,null)
+B.aBQ=new A.b0("Neve bagnata",null,null,null,null,null,null,null,null)
+B.aBR=new A.b0("Elimina",null,null,null,null,null,null,null,null)
+B.aBT=new A.b0("Rischio",null,null,null,null,null,null,null,null)
+B.aBU=new A.b0("Pendenza minima da segnalare",null,null,null,null,null,null,null,null)
+B.aBW=new A.b0("Esci",null,null,null,null,null,null,null,null)
 B.aBZ=new A.b0("Itinerari (Camptocamp)",null,null,null,null,null,null,null,null)
 B.aC_=new A.b0("Limite del bosco",null,null,null,null,null,null,null,null)
 B.aC0=new A.b0("Guida rapida",null,null,null,null,null,null,null,null)
